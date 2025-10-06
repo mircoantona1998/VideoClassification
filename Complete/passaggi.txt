@@ -1,0 +1,4 @@
+python src/train.py --data_root data --epochs 20 --batch_size 4 --clip_len 16 --target_fps 2 --out weights/r3d18_mvp.pth   
+python src/infer.py --videos_dir input_videos --weights weights/r3d18_mvp.pth --class_names_file class_names.txt --clip_len 16 --target_fps 2 --out_dir outputs
+
+python export_event_clips.py --outputs_dir outputs --videos_dir input_videos --out_dir event_clips --min_conf 0.4 --pre_pad 0.5 --post_pad 0.5

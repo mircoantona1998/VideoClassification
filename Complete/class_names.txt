@@ -1,0 +1,7 @@
+corretto_carta
+corretto_organico
+corretto_plastica
+corretto_vetro
+errore_autenticazione
+errore_rifiuto_a_terra
+nessun_conferimento
